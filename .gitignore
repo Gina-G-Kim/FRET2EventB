@@ -1,0 +1,34 @@
+# Generated pipeline output
+/out/
+
+# Locale-variant READMEs (e.g. a Korean translation) - kept local, not part
+# of the general project. Pattern is generic on purpose: it does not name
+# which locale exists locally. See .git/info/exclude for the exact filename.
+/README.*.md
+
+# FRET JSON export(s) you provide - potentially sensitive source documents;
+# never tracked. See data/input/README.md.
+/data/input/*.json
+
+# Native Rodin GUI install (rodin-gui.sh) - large platform-specific binaries
+/.rodin-gui/
+
+# Personal helper for the mac+ssh+Windows workflow (see its own header
+# comment) - specific to one person's setup, not part of the general project.
+/rodin-gui-remote.sh
+/docker/rodin-gui/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Rodin build products, should they ever be produced in place
+*.bcm
+*.bcc
+*.bpo
+*.bpr
+*.bps
+
+# macOS
+.DS_Store
